@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>일본어 일상 훈련 앱 (N3+)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>일본어 일상 훈련 앱</h1>
+      <p>N3 이상 학습자를 위한 말하기 · 듣기 · 단어 강화 프로그램</p>
+    </header>
+
+    <main>
+      <section class="card" id="daily-goal">
+        <h2>오늘의 목표</h2>
+        <div class="goal-grid">
+          <label>
+            말하기(분)
+            <input type="number" id="speakGoal" min="5" value="15" />
+          </label>
+          <label>
+            듣기(문제)
+            <input type="number" id="listenGoal" min="3" value="8" />
+          </label>
+          <label>
+            단어(개)
+            <input type="number" id="vocabGoal" min="5" value="20" />
+          </label>
+        </div>
+      </section>
+
+      <section class="card" id="speaking-card">
+        <h2>말하기 훈련</h2>
+        <p id="speakingPrompt" class="prompt"></p>
+        <div class="actions">
+          <button id="newPromptBtn">새 질문</button>
+          <button id="startRecBtn">녹음 시작</button>
+          <button id="stopRecBtn" disabled>녹음 종료</button>
+          <button id="playNativeBtn">원어민 발음 듣기</button>
+        </div>
+        <label class="feedback-label">
+          내 말하기 자동 인식 결과
+          <textarea id="speechResult" rows="3" readonly></textarea>
+        </label>
+      </section>
+
+      <section class="card" id="listening-card">
+        <h2>듣기 퀴즈</h2>
+        <p id="listeningSentence" class="prompt"></p>
+        <div class="actions">
+          <button id="playSentenceBtn">문장 듣기</button>
+        </div>
+        <label>
+          들은 내용을 일본어로 입력해보세요
+          <input id="listeningInput" type="text" placeholder="예: 明日は早く起きます。" />
+        </label>
+        <button id="checkListeningBtn">정답 확인</button>
+        <p id="listeningFeedback" class="feedback"></p>
+      </section>
+
+      <section class="card" id="vocab-card">
+        <h2>단어 강화 (N3~N2 일상 표현)</h2>
+        <div class="vocab-top">
+          <p id="vocabWord" class="prompt"></p>
+          <button id="nextWordBtn">다음 단어</button>
+        </div>
+        <label>
+          뜻 입력 (한국어)
+          <input id="vocabAnswer" type="text" placeholder="뜻을 입력하세요" />
+        </label>
+        <button id="checkVocabBtn">채점</button>
+        <p id="vocabFeedback" class="feedback"></p>
+      </section>
+
+      <section class="card" id="progress-card">
+        <h2>진행 현황</h2>
+        <ul>
+          <li>말하기 시도: <strong id="speakCount">0</strong>회</li>
+          <li>듣기 정답: <strong id="listenCorrect">0</strong>개</li>
+          <li>단어 정답: <strong id="vocabCorrect">0</strong>개</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
