@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>중국어 20분 생존 훈련</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>중국어 20분 생존 훈련</h1>
+      <p>하루 20분 · 듣기+말하기+미니 테스트</p>
+    </header>
+
+    <section class="card">
+      <h2 id="dayTitle">Day 1 · 세트 A</h2>
+      <p id="dayGoal" class="goal"></p>
+      <div class="controls">
+        <button id="prevDay">이전 날</button>
+        <button id="nextDay">다음 날</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>오늘의 문장 5개</h2>
+      <ul id="phraseList" class="phrase-list"></ul>
+      <div class="controls">
+        <button id="speakAll">전체 듣기</button>
+      </div>
+      <small>팁: 문장마다 ▶️를 눌러 듣고, 바로 3번 따라 말하세요.</small>
+    </section>
+
+    <section class="card">
+      <h2>20분 루틴</h2>
+      <ol>
+        <li><strong>8분</strong> 듣고 따라 말하기 (5문장 × 4회 반복)</li>
+        <li><strong>7분</strong> 1인 2역 역할극 (손님↔직원/동료)</li>
+        <li><strong>5분</strong> 미니 테스트</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>미니 테스트 (5분)</h2>
+      <div id="quizBox"></div>
+      <div class="controls">
+        <button id="checkQuiz">정답 확인</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
